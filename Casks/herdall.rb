@@ -1,7 +1,7 @@
 # Homebrew Cask for Herdall (published to edipert/homebrew-tap/Casks/herdall.rb).
 cask "herdall" do
-  version "0.6.0"
-  sha256 "83a79a59fa81341b85371c45aba0819ca8979d96c58a3d7a782bd7b69e293878"
+  version "0.7.0"
+  sha256 "081c074d76b984174bd55df1e5ea3202cead45fccb4ba1696d2877c46fc6b400"
 
   url "https://github.com/edipert/herdall-releases/releases/download/v#{version}/Herdall-#{version}.dmg"
   name "Herdall"
