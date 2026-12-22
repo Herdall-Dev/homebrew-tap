@@ -5,13 +5,13 @@ Official Homebrew tap for **[Herdall](https://herdall.dev)** — passive mission
 ## Install
 
 ```bash
-brew install --cask edipert/tap/herdall
+brew install --cask herdall-dev/tap/herdall
 ```
 
 Or tap first:
 
 ```bash
-brew tap edipert/tap
+brew tap herdall-dev/tap
 brew install --cask herdall
 ```
 
@@ -36,5 +36,5 @@ brew uninstall --cask --zap herdall
 ## Links
 
 - Website: [herdall.dev](https://herdall.dev)
-- Releases & Issue Tracker: [edipert/herdall-releases](https://github.com/edipert/herdall-releases)
+- Releases & Issue Tracker: [Herdall-Dev/herdall-releases](https://github.com/Herdall-Dev/herdall-releases)
 - Privacy Policy: [herdall.dev/privacy](https://herdall.dev/privacy)
